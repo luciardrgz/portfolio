@@ -1,11 +1,11 @@
 import React from "react";
 // components
-import Banner from "./components/Banner";
-import Nav from "./components/Nav";
-import Future from "./components/Future";
-import Present from "./components/Present";
-import Work from "./components/Work";
-import Contact from "./components/Contact";
+import Banner from "./Components/Banner";
+import Nav from "./Components/Nav";
+import Future from "./Components/Future";
+import Present from "./Components/Present";
+import Work from "./Components/Work";
+import Contact from "./Components/Contact";
 
 const App = () => {
   return (
